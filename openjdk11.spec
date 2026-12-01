@@ -25,12 +25,12 @@
 Summary:	Open-source implementation of the Java Platform, Standard Edition
 Summary(pl.UTF-8):	Wolnoźródłowa implementacja Java 11 SE
 Name:		openjdk11
-Version:	11.0.33
+Version:	11.0.33.1
 Release:	1
 License:	GPL v2
 Group:		Development/Languages/Java
 Source0:	https://github.com/openjdk/jdk11u/archive/jdk-%{version}-ga/%{name}-%{version}.tar.gz
-# Source0-md5:	cfb133f114083f1f458de8bfdfd9407f
+# Source0-md5:	e693439a5785013fe5b1ae2b80486cf7
 Source10:	make-cacerts.sh
 Patch0:		libpath.patch
 Patch1:		x32.patch
@@ -612,46 +612,46 @@ rm -rf $RPM_BUILD_ROOT
 %dir %{dstdir}/lib/jfr
 %{dstdir}/lib/jfr/*.jfc
 %dir %{dstdir}/lib/jli
-%attr(755,root,root) %{dstdir}/lib/jli/libjli.so
+%{dstdir}/lib/jli/libjli.so
 %{dstdir}/lib/security
 %dir %{dstdir}/lib/server
-%attr(755,root,root) %{dstdir}/lib/server/*.so
+%{dstdir}/lib/server/*.so
 %{dstdir}/lib/server/Xusage.txt
 %{!?with_zero:%{dstdir}/lib/classlist}
 %{dstdir}/lib/jrt-fs.jar
 %{dstdir}/lib/jvm.cfg
-%attr(755,root,root) %{dstdir}/lib/libattach.so
-%attr(755,root,root) %{dstdir}/lib/libawt.so
-%attr(755,root,root) %{dstdir}/lib/libawt_headless.so
-%attr(755,root,root) %{dstdir}/lib/libdt_socket.so
-%attr(755,root,root) %{dstdir}/lib/libextnet.so
-%attr(755,root,root) %{dstdir}/lib/libinstrument.so
-%attr(755,root,root) %{dstdir}/lib/libj2gss.so
-%attr(755,root,root) %{dstdir}/lib/libj2pcsc.so
-%attr(755,root,root) %{dstdir}/lib/libj2pkcs11.so
-%attr(755,root,root) %{dstdir}/lib/libjaas.so
-%attr(755,root,root) %{dstdir}/lib/libjava.so
-%attr(755,root,root) %{dstdir}/lib/libjimage.so
-%attr(755,root,root) %{dstdir}/lib/liblcms.so
-%attr(755,root,root) %{dstdir}/lib/libmanagement_agent.so
-%attr(755,root,root) %{dstdir}/lib/libmanagement_ext.so
-%attr(755,root,root) %{dstdir}/lib/libprefs.so
-%attr(755,root,root) %{dstdir}/lib/librmi.so
-%attr(755,root,root) %{dstdir}/lib/libsctp.so
-%attr(755,root,root) %{dstdir}/lib/libsunec.so
-%attr(755,root,root) %{dstdir}/lib/libjavajpeg.so
-%attr(755,root,root) %{dstdir}/lib/libjdwp.so
-%attr(755,root,root) %{dstdir}/lib/libjsig.so
-%attr(755,root,root) %{dstdir}/lib/libjsound.so
-%attr(755,root,root) %{dstdir}/lib/libmanagement.so
-%attr(755,root,root) %{dstdir}/lib/libmlib_image.so
-%attr(755,root,root) %{dstdir}/lib/libnet.so
-%attr(755,root,root) %{dstdir}/lib/libnio.so
+%{dstdir}/lib/libattach.so
+%{dstdir}/lib/libawt.so
+%{dstdir}/lib/libawt_headless.so
+%{dstdir}/lib/libdt_socket.so
+%{dstdir}/lib/libextnet.so
+%{dstdir}/lib/libinstrument.so
+%{dstdir}/lib/libj2gss.so
+%{dstdir}/lib/libj2pcsc.so
+%{dstdir}/lib/libj2pkcs11.so
+%{dstdir}/lib/libjaas.so
+%{dstdir}/lib/libjava.so
+%{dstdir}/lib/libjimage.so
+%{dstdir}/lib/liblcms.so
+%{dstdir}/lib/libmanagement_agent.so
+%{dstdir}/lib/libmanagement_ext.so
+%{dstdir}/lib/libprefs.so
+%{dstdir}/lib/librmi.so
+%{dstdir}/lib/libsctp.so
+%{dstdir}/lib/libsunec.so
+%{dstdir}/lib/libjavajpeg.so
+%{dstdir}/lib/libjdwp.so
+%{dstdir}/lib/libjsig.so
+%{dstdir}/lib/libjsound.so
+%{dstdir}/lib/libmanagement.so
+%{dstdir}/lib/libmlib_image.so
+%{dstdir}/lib/libnet.so
+%{dstdir}/lib/libnio.so
 %{!?with_zero:%attr(755,root,root) %{dstdir}/lib/libsaproc.so}
 %{?with_sunec:%attr(755,root,root) %{dstdir}/lib/libsunec.so}
-%attr(755,root,root) %{dstdir}/lib/libunpack.so
-%attr(755,root,root) %{dstdir}/lib/libverify.so
-%attr(755,root,root) %{dstdir}/lib/libzip.so
+%{dstdir}/lib/libunpack.so
+%{dstdir}/lib/libverify.so
+%{dstdir}/lib/libzip.so
 %attr(755,root,root) %{dstdir}/lib/jexec
 %attr(755,root,root) %{dstdir}/lib/jspawnhelper
 %{dstdir}/lib/modules
@@ -662,13 +662,13 @@ rm -rf $RPM_BUILD_ROOT
 
 %files jre-X11
 %defattr(644,root,root,755)
-%attr(755,root,root) %{dstdir}/lib/libsplashscreen.so
-%attr(755,root,root) %{dstdir}/lib/libawt_xawt.so
-%attr(755,root,root) %{dstdir}/lib/libjawt.so
+%{dstdir}/lib/libsplashscreen.so
+%{dstdir}/lib/libawt_xawt.so
+%{dstdir}/lib/libjawt.so
 
 %files jre-freetype
 %defattr(644,root,root,755)
-%attr(755,root,root) %{dstdir}/lib/libfontmanager.so
+%{dstdir}/lib/libfontmanager.so
 
 %files jmods
 %defattr(644,root,root,755)
